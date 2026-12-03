@@ -601,8 +601,8 @@ thin ones is not.
       answered 200, the twenty-four former guide domains and townofniwot.com
       answered with permanent redirects. **aragocorminerals.com did not
       answer** — its `www` host had no DNS record (the apex 308s to `www`).
-      Confirm it answers before deploying. Re-check and re-date whenever a
-      study changes.
+      Kept listed on the owner's call (he is fixing the DNS); confirm it
+      answers once that is done. Re-check and re-date whenever a study changes.
 - [x] The unwritten `areas/` scaffolds cannot be reached on the live site:
       `vercel.json` sends `/areas`, `/areas/<town>/` and anything below them
       to `/boulder-county-web-design/` with a temporary (307) redirect. After
