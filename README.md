@@ -8,7 +8,7 @@ requests at all.
 ```
 index.html                            home
 work/index.html                       /work/ — case study index
-work/inside-the-towns/index.html      own project — the 24-guide town network
+work/inside-the-towns/index.html      own project — the town-guide network (19 guides, one domain)
 work/townofniwot/index.html           own project — community guide (now redirects)
 work/aragocor-minerals/index.html     client project
 work/aragocor-internal-system/index.html  client project — the operations system
@@ -96,12 +96,12 @@ depends on them.
   work is never dressed as a commission. Outcomes in the "At a glance" strips
   are limited to things that can be counted. The "Counted, not claimed" strip
   under the home-page hero follows the same rule: every figure links to the
-  case study that measures it, and none stands alone. "25 live sites" is the
-  twenty-two town guides and their hub, AragoCor, and this site — if one of
-  them goes away, the number and the list on `/work/` change the same day.
-  (It was 10 until October 11, 2026, when the study caught up with seventeen
-  guides launched in the two weeks before, and 27 until October 13, when
-  Severance and Fort Lupton were folded into Windsor and Carbon Valley.) The
+  case study that measures it, and none stands alone. "105 towns" is the
+  count on Inside the Towns' own About page (19 guides plus 86 town pages) —
+  if it changes, the number and the list on `/work/` change the same day.
+  (It was "25 live sites" until December 3, 2026: the twenty-two guides, their
+  hub, AragoCor and this site. In November the network moved onto one
+  domain, insidethetowns.com, and the old guide domains became redirects.) The
   page weight in the strip is the home page's own: `measure.js --table`
   prints the line, so re-measure and paste it whenever the home page or
   anything it loads changes. (It replaced a Lighthouse score for
@@ -596,11 +596,13 @@ thin ones is not.
       "Book a call" and the link points at the 30-minute event that answers.
       Renaming the event to 20 minutes is optional; see "Email and the
       booking link" for what to do if it happens.
-- [x] Every site in the "All of it is live" list on `/work/` re-checked
-      answering, October 19, 2026 — the twenty-three network domains,
-      aragocorminerals.com, and the Severance, Fort Lupton and townofniwot.com
-      redirects. The dates on `/work/`, the Inside the Towns study and the
-      AragoCor study say so. Re-check and re-date whenever a study changes.
+- [ ] Every site in the "All of it is live" list on `/work/` re-checked
+      December 3, 2026: insidethetowns.com and its nineteen guide sections
+      answered 200, the twenty-four former guide domains and townofniwot.com
+      answered with permanent redirects. **aragocorminerals.com did not
+      answer** — its `www` host had no DNS record (the apex 308s to `www`).
+      Kept listed on the owner's call (he is fixing the DNS); confirm it
+      answers once that is done. Re-check and re-date whenever a study changes.
 - [x] The unwritten `areas/` scaffolds cannot be reached on the live site:
       `vercel.json` sends `/areas`, `/areas/<town>/` and anything below them
       to `/boulder-county-web-design/` with a temporary (307) redirect. After
@@ -615,11 +617,11 @@ thin ones is not.
       thumbnails, from local builds at the network's October 10 commit. See
       `case-studies/inside-the-towns/README.md`.
 - [x] Every page passes axe-core at WCAG 2.2 AA, at three widths.
-- [ ] Replace the Inside the Towns "Not yet measured" line with Buttondown
+- [ ] Replace the Inside the Towns "Not published here" line with Buttondown
       subscribers and Search Console clicks, each with its date range and
       source. Needs a real reporting period; do not estimate. First enable Web
-      Analytics on every live project of the network in the Vercel dashboard
-      (twenty-five, plus Castle Rock when it launches) — the script is already
-      on every page, but the dashboard side has to be switched on by hand.
+      Analytics on the network's one live domain in the Vercel dashboard (the
+      network added Google Analytics on November 26, 2026; the guides'
+      per-domain analytics stopped at their cutover).
 - [ ] Run PageSpeed on https://www.lernerworks.com/ after this deploys and, if
       you quote it anywhere, quote it with the date.
